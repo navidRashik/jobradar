@@ -57,4 +57,3 @@ data/
 # playwright
 /test-results/
 /playwright-report/
-config.bat
